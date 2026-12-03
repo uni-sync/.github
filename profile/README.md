@@ -3,7 +3,7 @@
 Uni-Sync gleicht Kalender, Kontakte und Aufgaben zwischen Handy, Tablet und
 Rechner ab. Es spricht CalDAV und CardDAV und arbeitet mit den Apps, die
 schon auf den Geräten sind: Kalender und Erinnerungen auf iPhone und iPad,
-Thunderbird und DAVx⁵ auf Android. Der Server steht in Nürnberg.
+Thunderbird und DAVx⁵ auf Android.
 
 Mehr auf [uni-sync.pro](https://uni-sync.pro), Anleitungen unter
 [uni-sync.pro/hilfe](https://uni-sync.pro/hilfe/).
